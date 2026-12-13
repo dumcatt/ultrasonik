@@ -32,9 +32,18 @@ bit_depth=24
 ;   256 = ~5.8ms
 ;   512 = ~11.6ms (safe fallback)
 buffer_size=192
+
+; Surround sound system (default: stereo, leave emtpy or omit for stereo)
+; 0 = stereo, 1 = 5.1, 2 = 7.1
+surround_system=
 ```
 
 The defaults (24-bit Int24LSB at 44100Hz with ~4ms buffer) match the audio configuration used by modern beatmania IIDX.
+
+#### Surround Upmixing
+You can upmix to the desired surround audio system by setting the `surround_system` paramenter in `ultrasonik.ini`.
+
+This mirrors main stereo audio to the other audio channels if you have them available. In case of Xonar AEs sound cards, this can be used for enabling headphone jacks.
 
 ## Requirements
 
